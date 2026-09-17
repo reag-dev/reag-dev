@@ -85,8 +85,8 @@ My focus is always on the **real business problem**, not just the code. Years wo
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Re-Gouveia-QA&show_icons=true&theme=tokyonight&hide_border=true" alt="Renan's GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Re-Gouveia-QA&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=reag-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="Renan's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=reag-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 ---
