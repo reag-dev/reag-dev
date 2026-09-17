@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Renan 👋</h1>
 
 <p align="center">
-  <b>Full Stack Developer 🚀 · JavaScript · TypeScript · React · Node.js</b> <br>
+  <b>Full Stack Developer 🚀 · JavaScript · TypeScript · React · Node.js </b> <br>
   I turn business requirements into web apps that solve real problems — from the database to the pixel.
 </p>
 
@@ -28,8 +28,10 @@ My focus is always on the **real business problem**, not just the code. Years wo
 
 - 🔭 Building full-stack web apps with **React, Next.js & Node.js**
 - 🧩 Comfortable across **front-end, back-end and integrations**
+- 🐳 Using **Docker** for local development environments
 - 🎓 Postgraduate in Full-stack Development
 - 🧪 Quality-minded: I bring automated testing into everything I build
+- 🐍 Currently learning **Python**
 - 🌎 Improving my English (B2) for global, remote opportunities
 
 ---
@@ -50,16 +52,19 @@ My focus is always on the **real business problem**, not just the code. Years wo
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Database & Services**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 **Tools & Quality**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
@@ -80,8 +85,8 @@ My focus is always on the **real business problem**, not just the code. Years wo
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Re-Gouveia-QA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Renan's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Re-Gouveia-QA&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Re-Gouveia-QA&show_icons=true&theme=tokyonight&hide_border=true" alt="Renan's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Re-Gouveia-QA&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 ---
